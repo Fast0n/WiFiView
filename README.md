@@ -3,7 +3,7 @@
 # WiFi View
 App android per la visualizzazione delle reti WiFi salvate
 
-[![Build Status][travis-image]][travis-url] 
+ 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/fast0n/WiFiView?style=social)
 ![GitHub Releases](https://img.shields.io/github/downloads/fast0n/WiFiView/total?style=social)
 
@@ -15,8 +15,6 @@ Licensed under the GPLv3: http://www.gnu.org/licenses/gpl-3.0.html
 
 
 <!-- Markdown link & img dfn's -->
-[travis-image]: https://travis-ci.org/Fast0n/WifiView.svg?branch=master
-[travis-url]: https://travis-ci.org/Fast0n/WifiView
 
 [version-image]: https://img.shields.io/github/release/fast0n/WifiView.svg?style=flat-square
 [version-url]: https://github.com/fast0n/WifiView/releases/latest
